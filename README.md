@@ -11,9 +11,10 @@ Python 3.10 ou plus récent. Aucune dépendance externe.
 ```bash
 python3 app.py add 2 3   # 5.0
 python3 app.py div 9 3   # 3.0
+python3 app.py mod 9 4   # 1.0
 ```
 
-Opérations disponibles : `add`, `sub`, `mul`, `div`.
+Opérations disponibles : `add`, `sub`, `mul`, `div`, `mod`.
 
 ## Tests
 
