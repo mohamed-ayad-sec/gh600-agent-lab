@@ -8,6 +8,7 @@ OPERATIONS = {
     "sub": operator.sub,
     "mul": operator.mul,
     "div": operator.truediv,
+    "mod": operator.mod,
 }
 
 
@@ -17,6 +18,8 @@ def calculer(operation: str, a: float, b: float) -> float:
         raise ValueError(f"Opération inconnue : {operation}")
     if operation == "div" and b == 0:
         raise ValueError("Division par zéro impossible")
+    if operation == "mod" and b == 0:
+        raise ValueError("Modulo par zéro impossible")
     return OPERATIONS[operation](a, b)
 
 
